@@ -1,3 +1,7 @@
+<a href="https://www.mysql.com/" target="_blank">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</a>
+
 # Laplace_immobiliere
 Création d'une base de données immobilière pour Laplace Immo
 
