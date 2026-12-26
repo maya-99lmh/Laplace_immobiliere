@@ -1,5 +1,5 @@
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+<a href="https://dbeaver.io/" target="_blank">
+  <img src="https://img.shields.io/badge/SQL_DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="SQL DBeaver"/>
 </a>
 
 # Laplace_immobiliere
